@@ -1,1 +1,1 @@
-Full NOAA SWPC OVATION hemispheric power file for 2026-12-05 (23:55 UTC snapshot). Exact content matches the emailed attachment. 287 data rows.
+Full NOAA SWPC OVATION hemispheric power file for 2026-12-06 (23:55 UTC snapshot). Exact content matches the emailed attachment. 287 data rows.
